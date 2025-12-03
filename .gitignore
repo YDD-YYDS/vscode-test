@@ -1,0 +1,64 @@
+# ==================== 通用过滤 ====================
+# 系统/临时文件
+Thumbs.db
+.DS_Store
+*.tmp
+*.log
+*.cache
+
+# VSCode本地配置（无需上传）
+.vscode/launch.json
+.vscode/extensions.json
+.vscode/settings.json
+
+# ==================== IAR编译产物（核心）====================
+obj/
+Objects/
+Debug/
+Release/
+*.o
+*.obj
+*.d
+*.dep
+*.pbi
+*.pbd
+*.lst
+*.map
+*.hex
+*.bin
+*.out
+*.exe
+*.ewp.bak
+*.eww.bak
+*.ewt.bak
+*.cfg.bak
+*.lnp
+*.cspybat
+IAR_*
+
+# ==================== STM32/CMSIS 冗余文件（重点）====================
+# 过滤CMSIS所有文档/HTML/图片/脚本
+Libraries/CMSIS/**/Documentation/
+Libraries/CMSIS/**/*.html
+Libraries/CMSIS/**/*.js
+Libraries/CMSIS/**/*.css
+Libraries/CMSIS/**/*.png
+Libraries/CMSIS/**/*.jpg
+Libraries/CMSIS/**/*.gif
+Libraries/CMSIS/**/*.svg
+Libraries/CMSIS/**/*.xsd
+Libraries/CMSIS/**/*.svd
+Libraries/CMSIS/**/SVDConv.exe
+
+# 过滤非IAR的启动文件（只保留iar目录下的启动文件）
+Libraries/CMSIS/**/Source/Templates/arm/
+Libraries/CMSIS/**/Source/Templates/gcc_ride7/
+Libraries/CMSIS/**/Source/Templates/TrueSTUDIO/
+
+# 过滤CMSIS冗余许可/说明文件
+Libraries/CMSIS/**/LICENSE.txt
+Libraries/CMSIS/**/Release_Notes.html
+
+# ==================== 其他冗余 ====================
+# 过滤CPAL驱动模板文件（保留核心源码）
+Libraries/STM32F0xx_CPAL_Driver/**/*_template.*
